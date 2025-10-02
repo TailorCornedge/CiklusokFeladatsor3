@@ -1,0 +1,7 @@
+C:\Users\szaboko\source\repos\CiklusokFeladatsor3\CiklusokFeladatsor3\bin\Debug\CiklusokFeladatsor3.exe.config
+C:\Users\szaboko\source\repos\CiklusokFeladatsor3\CiklusokFeladatsor3\bin\Debug\CiklusokFeladatsor3.exe
+C:\Users\szaboko\source\repos\CiklusokFeladatsor3\CiklusokFeladatsor3\bin\Debug\CiklusokFeladatsor3.pdb
+C:\Users\szaboko\source\repos\CiklusokFeladatsor3\CiklusokFeladatsor3\obj\Debug\CiklusokFeladatsor3.csproj.AssemblyReference.cache
+C:\Users\szaboko\source\repos\CiklusokFeladatsor3\CiklusokFeladatsor3\obj\Debug\CiklusokFeladatsor3.csproj.CoreCompileInputs.cache
+C:\Users\szaboko\source\repos\CiklusokFeladatsor3\CiklusokFeladatsor3\obj\Debug\CiklusokFeladatsor3.exe
+C:\Users\szaboko\source\repos\CiklusokFeladatsor3\CiklusokFeladatsor3\obj\Debug\CiklusokFeladatsor3.pdb
